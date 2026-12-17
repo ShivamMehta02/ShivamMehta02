@@ -1,33 +1,31 @@
-# Hi there, I'm Shivam Mehta 👋
+<p align="center"><img src="banner.svg" alt="Shivam Mehta, AI engineer: RAG, agents and evals" width="100%"></p>
 
-Welcome to my GitHub profile! I'm an aspiring **AI/ML Engineer** with a passion for problem-solving and building real-world applications using advanced technologies. I am constantly exploring new ways to apply **Artificial Intelligence**, **Machine Learning**, and **Data Science** to practical use cases.
+AI Engineer at ITgeeks with 1+ year of hands-on experience. I build production LLM, RAG and agent systems, and I test them until they hold up under real load.
 
-## 🚀 About Me
-- 🔭 I’m currently working on **AI/ML projects** that involve **Natural Language Processing (NLP)**, **Computer Vision**, and **Data Analytics**.
-- 🌱 I’m continuously learning and improving my skills in **deep learning**, **neural networks**, and **data preprocessing**.
-- 💬 Ask me about **machine learning**, **data science**, **Python**, **TensorFlow**, **Keras**, **NLP**, **deep learning**, and more!
-- 📚 I’m currently focusing on learning **unsupervised learning**, **deep learning frameworks**, and **advanced model optimization**.
-- 🧠 I love tackling real-world problems and exploring their solutions through the lens of **AI and ML**.
+[Portfolio](https://shivammehta.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shivam-mehta-803739303/) · shivam02032003mehta@gmail.com
 
-## 💡 Technologies & Tools I Work With
-- **Programming Languages**: C++, Python, R, SQL, HTML, CSS
-- **Data Science Tools**: Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebooks
-- **AI/ML Libraries**: TensorFlow, Keras, PyTorch, Scikit-learn, LangChain
-- **Deep Learning Techniques**: CNNs, RNNs, LSTMs, Attention Mechanisms
-- **Natural Language Processing**: Transformers, Tokenization, Text Classification, Named Entity Recognition (NER)
-- **Model Evaluation**: Cross-validation, Confusion Matrix, Accuracy, F1-Score
+### Projects you can open
 
-## 📂 Some of My Notable Projects:
-- **[ECG Classification](https://github.com/ShivamMehta02/ecg)**: Built a deep learning model to classify ECG records using TensorFlow and Keras. Achieved high recall and F1-score with a CNN model.
-- **[Interactive Q&A Chatbot](https://github.com/ShivamMehta02/chatbot)**: Developed a LangChain-based chatbot with dynamic conversations, achieving 85% accuracy in providing contextually relevant responses.
-- **[IMDb Sentiment Analysis](https://github.com/ShivamMehta02/IMDB_sentimnet_analysis)**: Built a sentiment analysis model for IMDb reviews using Simple RNN, achieving an 88% accuracy rate on a test dataset of 50,000+ reviews.
+| Project | What it does | Links |
+|---|---|---|
+| Brand Guardian | Audits YouTube ads for FTC and platform rules: Whisper + OCR, LangGraph, ChromaDB rules, Llama 3. Timestamped findings with the exact quote. | [Live](https://brand-guardian-ml-ops-gen-ai-multim.vercel.app) · [Code](https://github.com/ShivamMehta02/-Brand_Guardian-MLOps-GenAI-Multimodal) |
+| Pipeline Studio | A RAG pipeline in the browser: BM25 + HNSW, RRF fusion, re-ranking, grounding guard and a built-in eval. | [Live](https://shivammehta02.github.io/pipeline-studio/) · [Code](https://github.com/ShivamMehta02/pipeline-studio) |
+| Smart Doc Q&A | Upload documents and ask questions. Celery ingestion returns a job id at once; recursive chunking, FAISS, re-ranking. | [Code](https://github.com/ShivamMehta02/Smart-Doc-QA) |
+| Enterprise RAG assistant | Grounded answers to inventory questions over a Qdrant index of enterprise data. | [Code](https://github.com/ShivamMehta02/rag-enterprise-foundation) |
+| Player re-identification | Tracks players through occlusion with YOLOv11 + DeepSORT: 95%+ ID recovery, F1 0.91. | [Code](https://github.com/ShivamMehta02/deepsort_yolo) |
+| HistoGPT feasibility study | Hardware, latency and scaling of a multimodal pathology model, measured before anyone commits GPUs. | [Code](https://github.com/ShivamMehta02/histogpt-feasibility-study) |
 
-## 📈 Stats
-![Shivam's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ShivamMehta02&show_icons=true&hide_title=true&hide=prs&count_private=true&hide_border=true)
-![Shivam's GitHub Commits](https://github-readme-stats.vercel.app/api?username=ShivamMehta02&count_private=true&show_icons=true&hide_title=true&hide=prs&hide_border=true&include_all_commits=true&theme=radical)
+### Work
 
-## 📫 How to Reach Me
-- LinkedIn: [Shivam Mehta](https://www.linkedin.com/in/shivammehta02)
-- Email: shivam02032003mehta@gmail.com
+- **ITgeeks**, AI Developer · June 2026 – now. Hybrid RAG chatbot over merchant data; agent workflows for email dispatch; bulk invoice rendering 40s → 4s.
+- **Einweit Tech**, AI Engineer Intern · Jan – May 2026. Production RAG over 10k+ documents at sub-300ms; LLM inference tuned to ~0.21s.
+- **Stirring Minds**, AI Developer Intern · Sept – Dec 2025. Event-driven AI pipelines, 70% less manual work.
+- **MMF Infotech**, Data Science Intern · May – July 2025. ML pipeline on 100k+ records with GCP, BigQuery and Kafka; forecasting MAPE improved 15%.
 
-Feel free to explore my repositories and reach out to me with any questions or collaboration ideas. Let’s build something amazing together! 🚀
+### Notes I build by
+
+<img src="notes.svg" alt="overfetch, then re-rank · measure before shipping · never block the API" width="100%">
+
+### Stack
+
+Python · FastAPI · LangGraph · LangChain · Qdrant · FAISS · ChromaDB · Redis · Celery · Kafka · MLflow · Docker · PyTorch · GCP · BigQuery

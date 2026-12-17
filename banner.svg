@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-label="Shivam Mehta, AI engineer: RAG, agents and evals">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#18181b"/><stop offset="1" stop-color="#0e0e10"/></linearGradient>
+    <style>
+      .h{font-family:'Poppins','Inter','Segoe UI',Helvetica,Arial,sans-serif;font-weight:600}
+      .b{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif}
+      .m{font-family:'JetBrains Mono',Consolas,Menlo,monospace;font-size:13px}
+      .hand{font-family:'Caveat','Segoe Print','Bradley Hand','Noteworthy','Comic Sans MS',cursive}
+    </style>
+  </defs>
+  <rect width="880" height="220" rx="16" fill="url(#bg)"/>
+  <rect x=".5" y=".5" width="879" height="219" rx="15.5" fill="none" stroke="#2a2a2e"/>
+  <text class="h" x="40" y="92" fill="#ececee" font-size="44" letter-spacing="-0.6">Shivam Mehta</text>
+  <text class="b" x="40" y="128" fill="#b9b9c0" font-size="18">AI engineer · RAG, agents and evals · FastAPI, LangGraph, MLflow</text>
+  <g class="m" fill="#d6d6db">
+    <rect x="40" y="152" width="70" height="28" rx="7" fill="#1d1d20" stroke="#2a2a2e"/><text x="56" y="171">query</text>
+    <text x="118" y="171" fill="#55555b">→</text>
+    <rect x="136" y="152" width="98" height="28" rx="7" fill="#1d1d20" stroke="#2a2a2e"/><text x="150" y="171">retrieve</text>
+    <text x="242" y="171" fill="#55555b">→</text>
+    <rect x="260" y="152" width="90" height="28" rx="7" fill="#1d1d20" stroke="#2a2a2e"/><text x="274" y="171">re-rank</text>
+    <text x="358" y="171" fill="#55555b">→</text>
+    <rect x="376" y="152" width="70" height="28" rx="7" fill="#8b7cf6"/><text x="392" y="171" fill="#0b0b0c">eval</text>
+  </g>
+  <text class="hand" x="520" y="66" fill="#8b7cf6" font-size="26" transform="rotate(-4 520 66)">measure before shipping</text>
+  <path d="M590 84C584 132 540 160 462 166" fill="none" stroke="#8b7cf6" stroke-width="2" stroke-linecap="round"/>
+  <path d="M473 157l-11 9 12 7" fill="none" stroke="#8b7cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

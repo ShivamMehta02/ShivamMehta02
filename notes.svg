@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 172" width="880" height="172" role="img" aria-label="Notes: overfetch, then re-rank; measure before shipping; never block the API">
+  <defs>
+    <style>
+      .hand{font-family:'Caveat','Segoe Print','Bradley Hand','Noteworthy','Comic Sans MS',cursive;font-size:18px;fill:#8b7cf6}
+      .t{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#ececee}
+      .p{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;font-size:13.5px;fill:#b9b9c0}
+    </style>
+  </defs>
+  <g>
+    <rect x=".5" y=".5" width="283" height="171" rx="14" fill="#161618" stroke="#2a2a2e"/>
+    <text class="hand" x="20" y="44">overfetch, then re-rank</text>
+    <text class="t" x="20" y="78">Retrieve wide, cut narrow</text>
+    <text class="p"><tspan x="20" y="106">Hybrid search pulls a broad set,</tspan><tspan x="20" y="126">a re-ranker cuts it to the few</tspan><tspan x="20" y="146">chunks the LLM actually sees.</tspan></text>
+  </g>
+  <g transform="translate(298 0)">
+    <rect x=".5" y=".5" width="283" height="171" rx="14" fill="#161618" stroke="#2a2a2e"/>
+    <text class="hand" x="20" y="44">measure before shipping</text>
+    <text class="t" x="20" y="78">Golden set + synthetic data</text>
+    <text class="p"><tspan x="20" y="106">Every change is scored on Hit@1,</tspan><tspan x="20" y="126">Recall@k, MRR and nDCG,</tspan><tspan x="20" y="146">including questions to refuse.</tspan></text>
+  </g>
+  <g transform="translate(596 0)">
+    <rect x=".5" y=".5" width="283" height="171" rx="14" fill="#161618" stroke="#2a2a2e"/>
+    <text class="hand" x="20" y="44">never block the API</text>
+    <text class="t" x="20" y="78">Slow work goes to a queue</text>
+    <text class="p"><tspan x="20" y="106">Parsing and embedding run in</tspan><tspan x="20" y="126">workers; the API answers at once</tspan><tspan x="20" y="146">with a job id.</tspan></text>
+  </g>
+</svg>
