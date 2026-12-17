@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 110" width="390" height="110" role="img" aria-label="Smart Doc Q&amp;A ↗"><style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.hw{font-family:'CaveatEmbed','Segoe Print',cursive;font-weight:500;fill:#8b7cf6}
+.flow{stroke-dasharray:4 10;animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-28}}
+.dot{animation:move 2.6s linear infinite}@keyframes move{from{offset-distance:0%}to{offset-distance:100%}}
+.pulse{animation:glow 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes glow{50%{transform:scale(1.06);opacity:.85}}
+.draw{stroke-dasharray:260;stroke-dashoffset:260;animation:draw 1.6s .6s ease-out forwards}@keyframes draw{to{stroke-dashoffset:0}}
+.bar{transform-box:fill-box;transform-origin:left}
+.slow{animation:slow 6s linear infinite}.fast{animation:fast 6s cubic-bezier(.2,.8,.2,1) infinite}
+@keyframes slow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes fast{0%{transform:scaleX(0)}10%,100%{transform:scaleX(1)}}
+.done{animation:done 6s linear infinite;opacity:0}@keyframes done{0%,9%{opacity:0}11%,100%{opacity:1}}
+.ph{animation:ph 6s linear infinite}@keyframes ph{from{transform:translateX(0)}to{transform:translateX(250px)}}
+.flag{opacity:0;transform-box:fill-box;transform-origin:bottom;animation:flag 6s linear infinite}
+@keyframes flag{0%{opacity:0;transform:scale(.3)}5%{opacity:1;transform:scale(1.15)}9%,90%{opacity:1;transform:scale(1)}100%{opacity:0}}
+.gear{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.blk{animation:blk 6s ease-in-out infinite}@keyframes blk{0%,15%{fill:#2a2a33}30%,85%{fill:#8b7cf6}100%{fill:#2a2a33}}
+.hand1{transform-box:view-box;transform-origin:70px 80px;animation:spin 8s linear infinite}
+.strm{animation:strm 1.6s linear infinite}@keyframes strm{from{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}to{transform:translateX(120px);opacity:0}}
+.wave{animation:wave 5s ease-in-out infinite alternate}@keyframes wave{to{transform:translateX(-40px)}}
+.boat{animation:rise 5s ease-in-out infinite alternate}@keyframes rise{from{transform:translateY(10px) rotate(-2deg)}to{transform:translateY(-6px) rotate(2deg)}}
+.line{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 3s ease-out infinite alternate}
+.fill{transform-box:fill-box;transform-origin:left;animation:fillx 2.4s cubic-bezier(.2,.8,.2,1) both}@keyframes fillx{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.draw,.line{stroke-dashoffset:0}.flag,.done{opacity:1}}</style><rect x="1" y="1" width="388" height="108" rx="16" fill="#141416" stroke="#26262b"/>
+<text x="22" y="46" fill="#ededef" font-size="18" font-weight="700">Smart Doc Q&amp;A ↗</text>
+<text x="22" y="76" fill="#9b9ba3" font-size="14">Ask your PDFs; uploads never freeze the app</text></svg>

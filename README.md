@@ -1,31 +1,25 @@
-<p align="center"><img src="banner.svg" alt="Shivam Mehta, AI engineer: RAG, agents and evals" width="100%"></p>
+<p align="center"><img src="banner.svg" alt="Hi, I'm Shivam. I turn slow, costly work into AI that scales." width="100%"></p>
 
-AI Engineer at ITgeeks with 1+ year of hands-on experience. I build production LLM, RAG and agent systems, and I test them until they hold up under real load.
+<p align="center"><img src="stats.svg" alt="10x faster invoice downloads · 70% less manual work · data under a minute, used to be hourly · under 300 ms answers over 10k docs. $0 extra hardware for the invoice speed-up, under 1¢ of model cost per ad audit, $0 server bill for Pipeline Studio." width="100%"></p>
 
-[Portfolio](https://shivammehta.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shivam-mehta-803739303/) · shivam02032003mehta@gmail.com
+<p align="center">
+<img src="invoices.svg" alt="ITgeeks: invoices download 10x faster, 40s to 4s, with $0 extra hardware" width="49%">
+<a href="https://brand-guardian-ml-ops-gen-ai-multim.vercel.app"><img src="guardian.svg" alt="Brand Guardian: catches risky ad claims before launch, under 1 cent per ad. Try it live." width="49%"></a>
+<img src="automation.svg" alt="Stirring Minds: 70% less manual work with queue-based AI pipelines" width="49%">
+<img src="stream.svg" alt="MMF Infotech: data from hourly to under a minute, forecasts 15% more accurate" width="49%">
+</p>
 
-### Projects you can open
+<p align="center">
+<a href="https://shivammehta02.github.io/pipeline-studio/"><img src="mini-pipeline.svg" alt="Pipeline Studio" width="32%"></a>
+<a href="https://github.com/ShivamMehta02/Smart-Doc-QA"><img src="mini-docqa.svg" alt="Smart Doc Q&A" width="32%"></a>
+<a href="https://github.com/ShivamMehta02/histogpt-feasibility-study"><img src="mini-gpu.svg" alt="GPU sizing study" width="32%"></a>
+</p>
 
-| Project | What it does | Links |
-|---|---|---|
-| Brand Guardian | Audits YouTube ads for FTC and platform rules: Whisper + OCR, LangGraph, ChromaDB rules, Llama 3. Timestamped findings with the exact quote. | [Live](https://brand-guardian-ml-ops-gen-ai-multim.vercel.app) · [Code](https://github.com/ShivamMehta02/-Brand_Guardian-MLOps-GenAI-Multimodal) |
-| Pipeline Studio | A RAG pipeline in the browser: BM25 + HNSW, RRF fusion, re-ranking, grounding guard and a built-in eval. | [Live](https://shivammehta02.github.io/pipeline-studio/) · [Code](https://github.com/ShivamMehta02/pipeline-studio) |
-| Smart Doc Q&A | Upload documents and ask questions. Celery ingestion returns a job id at once; recursive chunking, FAISS, re-ranking. | [Code](https://github.com/ShivamMehta02/Smart-Doc-QA) |
-| Enterprise RAG assistant | Grounded answers to inventory questions over a Qdrant index of enterprise data. | [Code](https://github.com/ShivamMehta02/rag-enterprise-foundation) |
-| Player re-identification | Tracks players through occlusion with YOLOv11 + DeepSORT: 95%+ ID recovery, F1 0.91. | [Code](https://github.com/ShivamMehta02/deepsort_yolo) |
-| HistoGPT feasibility study | Hardware, latency and scaling of a multimodal pathology model, measured before anyone commits GPUs. | [Code](https://github.com/ShivamMehta02/histogpt-feasibility-study) |
+<p align="center"><img src="cta.svg" alt="Still here? Good sign. You've seen how fast I ship. Let's talk about what AI can turn around for your team." width="100%"></p>
 
-### Work
+<p align="center">
+<a href="https://www.linkedin.com/in/shivam-mehta-803739303/"><img src="btn-call.svg" alt="Book a 20-min call" height="48"></a>
+<a href="https://shivammehta.vercel.app"><img src="btn-portfolio.svg" alt="See the portfolio" height="48"></a>
+</p>
 
-- **ITgeeks**, AI Developer · June 2026 – now. Hybrid RAG chatbot over merchant data; agent workflows for email dispatch; bulk invoice rendering 40s → 4s.
-- **Einweit Tech**, AI Engineer Intern · Jan – May 2026. Production RAG over 10k+ documents at sub-300ms; LLM inference tuned to ~0.21s.
-- **Stirring Minds**, AI Developer Intern · Sept – Dec 2025. Event-driven AI pipelines, 70% less manual work.
-- **MMF Infotech**, Data Science Intern · May – July 2025. ML pipeline on 100k+ records with GCP, BigQuery and Kafka; forecasting MAPE improved 15%.
-
-### Notes I build by
-
-<img src="notes.svg" alt="overfetch, then re-rank · measure before shipping · never block the API" width="100%">
-
-### Stack
-
-Python · FastAPI · LangGraph · LangChain · Qdrant · FAISS · ChromaDB · Redis · Celery · Kafka · MLflow · Docker · PyTorch · GCP · BigQuery
+<p align="center"><sub>Python · FastAPI · LangGraph · Qdrant · Redis · Celery · Kafka · MLflow · Docker · GCP · shivam02032003mehta@gmail.com</sub></p>

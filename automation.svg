@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Stirring Minds · operations"><style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.hw{font-family:'CaveatEmbed','Segoe Print',cursive;font-weight:500;fill:#8b7cf6}
+.flow{stroke-dasharray:4 10;animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-28}}
+.dot{animation:move 2.6s linear infinite}@keyframes move{from{offset-distance:0%}to{offset-distance:100%}}
+.pulse{animation:glow 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes glow{50%{transform:scale(1.06);opacity:.85}}
+.draw{stroke-dasharray:260;stroke-dashoffset:260;animation:draw 1.6s .6s ease-out forwards}@keyframes draw{to{stroke-dashoffset:0}}
+.bar{transform-box:fill-box;transform-origin:left}
+.slow{animation:slow 6s linear infinite}.fast{animation:fast 6s cubic-bezier(.2,.8,.2,1) infinite}
+@keyframes slow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes fast{0%{transform:scaleX(0)}10%,100%{transform:scaleX(1)}}
+.done{animation:done 6s linear infinite;opacity:0}@keyframes done{0%,9%{opacity:0}11%,100%{opacity:1}}
+.ph{animation:ph 6s linear infinite}@keyframes ph{from{transform:translateX(0)}to{transform:translateX(250px)}}
+.flag{opacity:0;transform-box:fill-box;transform-origin:bottom;animation:flag 6s linear infinite}
+@keyframes flag{0%{opacity:0;transform:scale(.3)}5%{opacity:1;transform:scale(1.15)}9%,90%{opacity:1;transform:scale(1)}100%{opacity:0}}
+.gear{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.blk{animation:blk 6s ease-in-out infinite}@keyframes blk{0%,15%{fill:#2a2a33}30%,85%{fill:#8b7cf6}100%{fill:#2a2a33}}
+.hand1{transform-box:view-box;transform-origin:70px 80px;animation:spin 8s linear infinite}
+.strm{animation:strm 1.6s linear infinite}@keyframes strm{from{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}to{transform:translateX(120px);opacity:0}}
+.wave{animation:wave 5s ease-in-out infinite alternate}@keyframes wave{to{transform:translateX(-40px)}}
+.boat{animation:rise 5s ease-in-out infinite alternate}@keyframes rise{from{transform:translateY(10px) rotate(-2deg)}to{transform:translateY(-6px) rotate(2deg)}}
+.line{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 3s ease-out infinite alternate}
+.fill{transform-box:fill-box;transform-origin:left;animation:fillx 2.4s cubic-bezier(.2,.8,.2,1) both}@keyframes fillx{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.draw,.line{stroke-dashoffset:0}.flag,.done{opacity:1}}</style><rect x="1" y="1" width="598" height="398" rx="20" fill="#141416" stroke="#26262b"/>
+<path d="M1 21a20 20 0 0 1 20-20h558a20 20 0 0 1 20 20v219H1z" fill="#0e0e12"/><path d="M1 240h598" stroke="#26262b"/>
+<svg x="40" y="10" width="520" height="230" viewBox="0 0 320 160">
+          <g transform="translate(40 34)">
+            <rect class="blk" x="0" y="0" width="30" height="30" rx="6" style="animation-delay:0s"/><rect class="blk" x="36" y="0" width="30" height="30" rx="6" style="animation-delay:.15s"/><rect class="blk" x="72" y="0" width="30" height="30" rx="6" style="animation-delay:.3s"/><rect class="blk" x="108" y="0" width="30" height="30" rx="6" style="animation-delay:.45s"/><rect class="blk" x="144" y="0" width="30" height="30" rx="6" style="animation-delay:.6s"/>
+            <rect class="blk" x="0" y="36" width="30" height="30" rx="6" style="animation-delay:.75s"/><rect class="blk" x="36" y="36" width="30" height="30" rx="6" style="animation-delay:.9s"/>
+            <rect x="72" y="36" width="30" height="30" rx="6" fill="#2a2a33"/><rect x="108" y="36" width="30" height="30" rx="6" fill="#2a2a33"/><rect x="144" y="36" width="30" height="30" rx="6" fill="#2a2a33"/>
+          </g>
+          <g transform="translate(250 66)"><g class="gear"><circle r="22" fill="none" stroke="#8b7cf6" stroke-width="9" stroke-dasharray="7 5"/><circle r="12" fill="#8b7cf6"/></g><circle r="5" fill="#0e0e12"/></g>
+          <text x="40" y="128" fill="#8b7cf6" font-size="13" font-weight="600">automated</text><text x="140" y="128" fill="#9b9ba3" font-size="13">still by hand</text>
+        </svg>
+<text x="28" y="282" fill="#9b9ba3" font-size="15">Stirring Minds · operations</text>
+<text x="28" y="320" font-size="25" font-weight="700" letter-spacing="-.4"><tspan fill="#4ade80">70% less</tspan><tspan fill="#ededef"> manual work</tspan></text>
+<text x="28" y="356" fill="#9b9ba3" font-size="17">Queue-based AI pipelines took over the repeat steps.</text>
+</svg>
