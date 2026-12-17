@@ -15,6 +15,8 @@
 <a href="https://github.com/ShivamMehta02/histogpt-feasibility-study"><img src="mini-gpu.svg" alt="GPU sizing study" width="32%"></a>
 </p>
 
+<p align="center"><img src="stack.svg" alt="Stack: RAG, LangChain, LangGraph, Qdrant, BM25, FAISS, Python, FastAPI, Redis, Celery, MLflow, Docker, Kafka, GCP, BigQuery, LangSmith, Selenium, PyTorch, scikit-learn, OpenCV" width="100%"></p>
+
 <p align="center"><img src="cta.svg" alt="Still here? Good sign. You've seen how fast I ship. Let's talk about what AI can turn around for your team." width="100%"></p>
 
 <p align="center">
@@ -22,4 +24,4 @@
 <a href="https://shivammehta.vercel.app"><img src="btn-portfolio.svg" alt="See the portfolio" height="48"></a>
 </p>
 
-<p align="center"><sub>Python · FastAPI · LangGraph · Qdrant · Redis · Celery · Kafka · MLflow · Docker · GCP · shivam02032003mehta@gmail.com</sub></p>
+<p align="center"><sub>shivam02032003mehta@gmail.com</sub></p>
